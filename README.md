@@ -60,8 +60,8 @@ O ambiente do experimento foi Google Colab com A100 de 40 GB. O [notebook atual]
 
 ```sh
 git clone --branch pipeline --single-branch \
-  https://github.com/mh131105/Fine-tuning-de-LLM-para-Text-to-SQL.git
-cd Fine-tuning-de-LLM-para-Text-to-SQL
+  https://github.com/mh131105/text-to-sql.git
+cd text-to-sql
 python -m pip install -r requirements.txt
 python -m scripts.prepare_spider \
   --data_dir data/raw/spider --output_dir data/processed/spider
